@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="typografy.css">
+</head>
+<body>
+<main class="main">
+  <section class="desktop-1">
+    <header class="header">
+      <img src="./imeges/logo.svg" alt="Логотип" class="header__logo">
+      <nav class="header__nav">
+        <button class="header__nav-btn font-18">о компании</button>
+        <button class="header__nav-btn font-18">услуги</button>
+        <button class="header__nav-btn font-18">контакты</button>
+        <button type="button" class="menu-mobile__btn">
+          <img src="./imeges/menu.svg" alt="" class="header__menu">
+        </button>
+      </nav>
+    </header>
+    <div class="background_fon">
+      <div class="order_tour">
+        <svg class="close__icon" width="30px"  viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 5L4.99998 19M5.00001 5L19 19" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <input type="text" class="order_tour__input font-18" id="name" placeholder="Введите имя"/>
+        <input type="text" class="order_tour__input font-18" id="phone" placeholder="Введите номер телефона"/>
+        <button class="green__btn desktop-1__btn send__btn font-18">отправить</button>
+      </div>
+    </div>
+        <ul class="menu-mobile">
+          <li class="menu-mobile__item font-18">о компании</li>
+          <li class="menu-mobile__item font-18">услуги</li>
+          <li class="menu-mobile__item font-18">контакты</li>
+        </ul>
+    <div class="desktop-1__content">
+      <h1 class="desktop-1__title font-100">Природный парк ергаки</h1>
+      <div class="container__order">
+        <div class="container__info">
+          <div class="container__info-item">
+            <img src="./imeges/Календарь.svg" alt="" class="welcome__img">
+            <p class="welcome__text font-18">4 дня</p>
+          </div>
+          <img src="./imeges/Vector%202.svg" alt="" class="welcome__vector">
+          <div class="container__info-item">
+            <img src="./imeges/Количество%20человек.svg" alt="" class="welcome__img">
+            <p class="welcome__text font-18">16 чел</p>
+          </div>
+          <img src="./imeges/Vector%202.svg" alt="" class="welcome__vector">
+          <div class="container__info-item">
+            <img src="./imeges/Расстояние.svg" alt="" class="welcome__img">
+            <p class="welcome__text font-18">80 км</p>
+          </div>
+        </div>
+        <button class="green__btn desktop-1__btn open__modal font-18" >заказать тур</button>
+      </div>
+    </div>
+  </section>
+  <section class="desktop-2">
+    <img src="./imeges/hill.png" alt="" class="desktop-2__img">
+    <div class="desktop-2__content">
+      <h2 class="desktop-2__title font-60">краткая информация</h2>
+      <p class="desktop-2__text font-18_regular">Хребет Ергаки - уникальный район, который без
+        преувеличения можно назвать жемчужиной
+        западных саян. Это живописнейший уголок земли,
+        где нам встретятся неприступные скальные пики,
+        чистейшие горные озёра, могучие кедры,
+        красивейшие водопады и каменные идол,
+        напоминающие людей и сказочных животных.</p>
+      <p class="desktop-2__text font-18_regular">Также это место можно смело назвать территорией
+        легенд. Одна из легенд гласит, что устремленные к
+        небу скалы - это пальцы гордеца, превращенного
+        богами в камень. Отсюда и появилось название
+        горного массива “Ергаки” : в переводе с тюркского
+        это слово означает “пальцы”.</p>
+      <button class="green__btn desktop-2__btn font-18">заказать тур</button>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer__content">
+      <div class="footer__title font-60">записывайтесь,<br><span class="footer__span color-green font-60">приключения вас ждут!</span>
+      </div>
+      <div class="footer__info">
+        <div class="footer__socials">
+          <img src="./imeges/Telegram.svg" alt="" class="footer__img">
+          <img src="./imeges/Whatsapp.svg" alt="" class="footer__img">
+          <img src="./imeges/Telephone.svg" alt="" class="footer__img">
+        </div>
+        <div class="footer__help">
+          <a class="footer__text font-18">Публичная оферта</a>
+          <a class="footer__text font-18">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</main>
+<script src="https://unpkg.com/imask"></script>
+<script>
+    const phoneMask = IMask(document.getElementById('phone'), {
+        mask: '+{7} (000) 000-00-00',
+        lazy: false,  // показывать маску сразу
+    });
+const burgerMenu = document.querySelector('.menu-mobile__btn');
+    const element = document.querySelector('.menu-mobile');
+    if (burgerMenu && element) {
+        burgerMenu.addEventListener('click', () => {
+            if (element.style.display === 'none' || element.style.display === '') {
+                element.style.display = 'flex';
+                burgerMenu.querySelector('img').src = './imeges/close.svg';
+            } else {
+                element.style.display = 'none';
+                burgerMenu.querySelector('img').src = './imeges/menu.svg';
+            }
+        });
+    }
+    const orderTour = document.querySelector('.close__icon');
+    const openOrderTour = document.querySelector('.open__modal');
+    const orderFon = document.querySelector('.background_fon')
+    if (orderFon && openOrderTour) {
+        openOrderTour.addEventListener('click', () => {
+            console.log('open')
+            orderFon.style.display = 'flex';
+        })
+    }
+    if (orderTour && orderFon) {
+        orderTour.addEventListener('click', () => {
+            orderFon.style.display = 'none';
+        });
+    }
+    const sendTour = document.querySelector('.send__btn');
+    if (sendTour) {
+        sendTour.addEventListener('click', () => {
+            console.log('send')
+            const name = document.querySelector('#name').value;
+            const phone = document.querySelector('#phone').value;
+            console.log(name, phone, parseInt(phone.replace(/[^\d]/g, '')))
+            const phoneNumber = parseInt(phone.replace(/[^\d]/g, ''));
+            fetch('http://localhost:3003/client', {
+                method: 'POST',                    // Обязательно указываем метод
+                headers: {
+                    'Content-Type': 'application/json',  // Говорим серверу, что отправляем JSON
+                    // Если нужна авторизация:
+                    // 'Authorization': 'Bearer ваш_токен'
+                },
+                body: JSON.stringify({             // Преобразуем объект в JSON-строку
+                    name: name,
+                    phone: phoneNumber,
+                })
+            })
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error(`Ошибка HTTP: ${response.status}`);
+                    }
+                    return response.json();          // или .text(), если сервер возвращает не JSON
+                })
+                .then(data => {
+                    console.log('Успех:', data);
+                })
+                .catch(error => {
+                    console.error('Ошибка:', error);
+                });
+        })
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+@font-face {
+    font-family: 'Manrope'; /* имя шрифта */
+    src: url('fonts/Manrope-SemiBold.ttf') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap; /* быстрая загрузка */
+}
+@font-face {
+    font-family: 'Manrope'; /* имя шрифта */
+    src: url('fonts/Manrope-Bold.ttf') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap; /* быстрая загрузка */
+}
+@font-face {
+    font-family: 'Manrope'; /* имя шрифта */
+    src: url('fonts/Manrope-Regular.ttf') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap; /* быстрая загрузка */
+}
+.font-18 {
+    font-weight: 600;
+    font-size: 18px;
+    font-family: inherit;
+}
+.font-100 {
+    font-weight: 700;
+    font-family: inherit;
+    font-size: 100px;
+    color: var(--white-color);
+}
+.font-18_regular {
+    font-weight: 400;
+    font-size: 18px;
+    font-family: inherit;
+}
+.font-60 {
+    font-weight: 700;
+    font-family: inherit;
+    font-size: 60px;
+}
+@media (max-width: 850px) {
+    .font-18 {
+        font-size: 15px;
+    }
+    .font-100 {
+        font-size: 55px;
+    }
+    .font-60 {
+        font-size: 35px;
+    }
+    .font-18_regular {
+        font-size: 14px;
+    }
+}
+@media (max-width: 600px) {
+    .font-100 {
+        font-size: 40px;
+    }
+    .font-18 {
+        font-size: 18px;
+    }
+    .font-60 {
+        font-size: 25px;
+    }
+}

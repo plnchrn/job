@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+  <style>
+    .trans-container {
+        background: blueviolet;
+        width: 100px;
+        height: 100px;
+        position: relative;
+        animation: move 0.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes move {
+        to {left: 0}
+        from {left: 360px}
+    }
+  </style>
+</head>
+<body>
+<div class="trans-container"></div>
+
+</body>
+</html>

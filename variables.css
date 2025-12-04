@@ -1,0 +1,11 @@
+:root {
+    --green-color: #BFED74;
+    --blue-green-color: #2A4A56;
+    --button-menu-color: rgba(255, 255, 255, 0.3);
+    --dark-gray-color: #2F2F2F;
+    --white-color: #FFFFFF;
+    --button-menu-color1: rgba(255, 255, 255, 0);
+}
+.color-green {
+    color: var(--green-color);
+}
